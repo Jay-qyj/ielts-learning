@@ -75,11 +75,10 @@ create the anon key → wire it into the frontend build config.
 
 ## Hosting note (read before choosing GitHub Pages)
 
-On GitHub Free, **Pages works only for public repositories**. Publishing
-Pages from a private repo needs a paid plan (Pro/Team/Enterprise) — and even
-then the published site is public. Free alternatives that deploy from a
-**private** repo: Cloudflare Pages, Netlify, Vercel (all have free tiers).
-Keep this repo private: it contains the owner's learning data.
+On GitHub Free, Pages is free for public repositories, and this repo is
+public, so Pages works. Free alternatives: Cloudflare Pages, Netlify, Vercel
+(all have free tiers). The repo is public by the owner's choice — it holds
+learning data, but no secrets and no keys.
 
 ## Original board (Hatch)
 

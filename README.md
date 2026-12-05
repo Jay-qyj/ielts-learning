@@ -31,14 +31,13 @@ Supabase project, one hosting setup) serve all boards.
   its own tables (its `drizzle/` migrations already describe the schema).
   Free tier ($0): 500 MB database — far more than these boards need. Free
   projects pause after 7 days of inactivity (one click to resume).
-- **Hosting: static site.** GitHub Pages works only for public repos on
-  GitHub Free; this repo is private, so use Cloudflare Pages, Netlify, or
-  Vercel (free tiers, deploy from a private repo).
+- **Hosting: static site.** GitHub Pages is free for public repos, and this repo is public, so Pages works. Alternatives: Cloudflare Pages, Netlify, Vercel (free tiers).
 - **No secrets in this repo.** No API keys, no Supabase service-role keys,
   no passwords. Keys go in deployment config only.
 
 ## Rules
 
-- Keep this repo **private** — it contains the owner's learning data.
+- This repo is public by the owner's choice. Still: no secrets in it — no
+  keys, no passwords.
 - The live boards keep running on the Hatch platform until their Supabase
   versions are verified. Do not edit a live board from this repo.
