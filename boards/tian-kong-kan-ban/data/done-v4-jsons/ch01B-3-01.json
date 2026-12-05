@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "kind": "chunk",
+      "text": "on schedule",
+      "meaning": "按时，如期",
+      "distractors": [
+        "提前",
+        "延后",
+        "在日程表上",
+        "不定期",
+        "偶然"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "monsoon",
+      "answer": "n. 季风",
+      "distractors": [
+        "n. 季节",
+        "n. 豪宅",
+        "n. 怪物",
+        "n. 潮汐",
+        "n. 干旱"
+      ]
+    }
+  ]
+}

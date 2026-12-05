@@ -1,0 +1,52 @@
+{
+ "items": [
+  {
+   "kind": "chunk",
+   "text": "Dead-level ground",
+   "meaning": "绝对平坦的地面",
+   "distractors": [
+    "磨碎的谷物",
+    "死气沉沉的土壤",
+    "倾斜的坡地",
+    "高低起伏的岩层",
+    "肥沃的耕地"
+   ]
+  },
+  {
+   "kind": "word",
+   "word": "plain",
+   "answer": "n. 平原",
+   "distractors": [
+    "n. 飞机",
+    "n. 平面",
+    "n. 计划",
+    "n. 植物",
+    "n. 行星"
+   ]
+  },
+  {
+   "kind": "chunk",
+   "text": "a flat-topped table of rock",
+   "meaning": "平顶的岩石台地",
+   "distractors": [
+    "木制餐桌",
+    "喧闹的摇滚乐",
+    "一套公寓住宅",
+    "陡峭的山峰",
+    "狭窄的峡谷"
+   ]
+  },
+  {
+   "kind": "word",
+   "word": "plateau",
+   "answer": "n. 高原",
+   "distractors": [
+    "n. 平原",
+    "n. 盆地",
+    "n. 山脉",
+    "n. 丘陵",
+    "n. 盘子"
+   ]
+  }
+ ]
+}

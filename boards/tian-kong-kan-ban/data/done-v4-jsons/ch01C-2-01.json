@@ -1,0 +1,28 @@
+{
+ "items": [
+  {
+   "kind": "word",
+   "word": "cave",
+   "answer": "n. 洞穴，山洞",
+   "distractors": [
+    "n. 峡谷",
+    "n. 隧道",
+    "n. 裂缝",
+    "n. 地下室",
+    "n. 矿坑"
+   ]
+  },
+  {
+   "kind": "word",
+   "word": "cliff",
+   "answer": "n. 悬崖，峭壁",
+   "distractors": [
+    "n. 斜坡",
+    "n. 山谷",
+    "n. 洞穴",
+    "n. 山顶",
+    "n. 平原"
+   ]
+  }
+ ]
+}

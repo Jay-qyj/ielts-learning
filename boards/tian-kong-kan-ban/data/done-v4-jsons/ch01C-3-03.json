@@ -1,0 +1,28 @@
+{
+ "items": [
+  {
+   "kind": "word",
+   "word": "axis",
+   "answer": "n. 轴",
+   "distractors": [
+    "n. 轨道",
+    "n. 倾斜",
+    "n. 支点",
+    "n. 角度",
+    "n. 中心"
+   ]
+  },
+  {
+   "kind": "word",
+   "word": "pole",
+   "answer": "n. （地）极",
+   "distractors": [
+    "n. 端点",
+    "n. 投票",
+    "n. 水塘",
+    "n. 赤道",
+    "n. 轴线"
+   ]
+  }
+ ]
+}

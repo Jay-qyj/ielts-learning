@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "minerals",
+      "answer": "n. 矿物",
+      "distractors": [
+        "n. 金属",
+        "n. 矿石",
+        "n. 岩石",
+        "n. 矿山",
+        "n. 化石"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "in themselves",
+      "meaning": "本身",
+      "distractors": [
+        "独自，单独",
+        "为他们自己",
+        "在他们之间",
+        "他们本人，亲自",
+        "在他们自己内部"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "quartz",
+      "answer": "n. 石英",
+      "distractors": [
+        "n. 夸脱",
+        "n. 钻石",
+        "n. 玻璃",
+        "n. 铁矿",
+        "n. 石墨"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "granite",
+      "answer": "n. 花岗岩",
+      "distractors": [
+        "n. 大理石",
+        "n. 石灰岩",
+        "n. 砂岩",
+        "n. 玄武岩",
+        "n. 页岩"
+      ]
+    }
+  ]
+}

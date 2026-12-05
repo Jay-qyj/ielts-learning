@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "kind": "chunk",
+      "text": "bends you over",
+      "meaning": "把你吹得弯下腰",
+      "distractors": [
+        "身体被推倒在地",
+        "双脚无法继续前进",
+        "强风被挡在身前",
+        "整个人被卷向空中",
+        "行进方向被改变"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "gale",
+      "answer": "n. 大风",
+      "distractors": [
+        "n. 微风",
+        "n. 暴雨",
+        "n. 冰雹",
+        "n. 沙尘暴",
+        "n. 龙卷风"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "further up the scale",
+      "meaning": "在风力等级上更高一级",
+      "distractors": [
+        "海拔位置更靠上",
+        "温度读数更大",
+        "水位线上升",
+        "价格水平上涨",
+        "楼层数增加"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "hurricane",
+      "answer": "n. 飓风",
+      "distractors": [
+        "n. 龙卷风",
+        "n. 微风",
+        "n. 暴雨",
+        "n. 洪水",
+        "n. 干旱"
+      ]
+    }
+  ]
+}

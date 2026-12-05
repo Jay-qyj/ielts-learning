@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "kind": "chunk",
+      "text": "wedged between Europe and Africa",
+      "meaning": "夹在欧洲和非洲之间",
+      "distractors": [
+        "与周边地区接壤",
+        "横跨两大洲",
+        "被陆地环绕",
+        "将两片区域隔开",
+        "向南方延伸"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "Mediterranean",
+      "answer": "n. 地中海",
+      "distractors": [
+        "n. 奖牌",
+        "n. 媒体",
+        "adj. 医疗的",
+        "n. 冥想",
+        "v. 调解"
+      ]
+    }
+  ]
+}

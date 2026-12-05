@@ -1,0 +1,52 @@
+{
+ "items": [
+  {
+   "kind": "word",
+   "word": "tornado",
+   "answer": "n. 龙卷风",
+   "distractors": [
+    "n. 飓风",
+    "n. 雷暴",
+    "n. 沙尘暴",
+    "n. 干旱",
+    "n. 热浪"
+   ]
+  },
+  {
+   "kind": "word",
+   "word": "typhoon",
+   "answer": "n. 台风",
+   "distractors": [
+    "n. 季风",
+    "n. 暴雨",
+    "n. 海啸",
+    "n. 地震",
+    "n. 霜冻"
+   ]
+  },
+  {
+   "kind": "chunk",
+   "text": "the same force",
+   "meaning": "同一种力量",
+   "distractors": [
+    "起因完全一致",
+    "质量相等",
+    "现象非常一致",
+    "能量水平相当",
+    "速度完全相同"
+   ]
+  },
+  {
+   "kind": "chunk",
+   "text": "differently shaped",
+   "meaning": "形态不同",
+   "distractors": [
+    "被均匀分配的",
+    "被剃光毛发的",
+    "被锋利边缘划破的",
+    "颜色深浅不一的",
+    "困难地完成的"
+   ]
+  }
+ ]
+}

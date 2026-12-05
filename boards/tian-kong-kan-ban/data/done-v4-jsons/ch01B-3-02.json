@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "monsoon",
+      "answer": "n. 雨季",
+      "distractors": [
+        "n. 纪念碑",
+        "n. 怪物",
+        "n. 大厦",
+        "n. 垄断",
+        "n. 独白"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "left with",
+      "meaning": "剩下；留下",
+      "distractors": [
+        "前往，动身去",
+        "遗漏，排除在外",
+        "落后，被抛在后面",
+        "停止，中断",
+        "不打扰，放任不管"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "nothing but",
+      "meaning": "只有；仅仅",
+      "distractors": [
+        "根本不，决不",
+        "差不多，几乎",
+        "要不是，如果没有",
+        "极其，非常",
+        "无异于，简直是"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "mist",
+      "answer": "n. 薄雾",
+      "distractors": [
+        "v. 错过",
+        "adj. 潮湿的",
+        "n. 拳头",
+        "n. 中间，当中",
+        "adj. 最多的；大多数的"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "magma",
+      "answer": "n. 岩浆",
+      "distractors": [
+        "n. 熔岩",
+        "n. 磁体",
+        "n. 权贵",
+        "n. 蛆虫",
+        "n. 大宪章"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "volcano",
+      "answer": "n. 火山",
+      "distractors": [
+        "n. 火神",
+        "n. 硫化",
+        "adj. 自愿的",
+        "n. 体积",
+        "n. 伏特"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "erupts",
+      "answer": "v. 爆发，喷发",
+      "distractors": [
+        "v. 熄灭",
+        "v. 冷却",
+        "v. 凝固",
+        "v. 平息",
+        "v. 抑制"
+      ]
+    }
+  ]
+}

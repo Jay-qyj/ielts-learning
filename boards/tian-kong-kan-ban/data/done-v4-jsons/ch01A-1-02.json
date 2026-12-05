@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "core",
+      "answer": "n. 中心，核心；地核",
+      "distractors": [
+        "n. 得分，分数",
+        "n. 治愈，疗法",
+        "n. 绳索，粗线",
+        "n. 软木塞",
+        "n. 玉米"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "mantle",
+      "answer": "n. 地幔",
+      "distractors": [
+        "n. 壁炉架，炉台",
+        "n. 金属，金属材料",
+        "n. 螳螂",
+        "n. 蝠鲼",
+        "n. 轧布机，碾压机"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "crust",
+      "answer": "n. 地壳；外壳",
+      "distractors": [
+        "n. 信任，信赖",
+        "n. 铁锈",
+        "n. 拥挤的人群",
+        "n. 山顶，浪尖",
+        "n. 十字架，十字形"
+      ]
+    }
+  ]
+}

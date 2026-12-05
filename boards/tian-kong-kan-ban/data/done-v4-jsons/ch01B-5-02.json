@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "kind": "chunk",
+      "text": "in one breath",
+      "meaning": "一口气地，不间断地",
+      "distractors": [
+        "屏住呼吸地",
+        "气喘吁吁地",
+        "缓慢地",
+        "分阶段地",
+        "断断续续地"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "torrent",
+      "answer": "n. 激流，洪流",
+      "distractors": [
+        "n. 干旱",
+        "n. 恐怖",
+        "n. 龙卷风",
+        "adj. 炎热的",
+        "n. 水滴"
+      ]
+    }
+  ]
+}

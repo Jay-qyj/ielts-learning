@@ -1,0 +1,40 @@
+{
+ "items": [
+  {
+   "kind": "chunk",
+   "text": "worn down",
+   "meaning": "磨损，耗损",
+   "distractors": [
+    "拆除，拆毁",
+    "拒绝，驳回",
+    "写下，记录",
+    "关闭，停业",
+    "平静下来，镇定"
+   ]
+  },
+  {
+   "kind": "word",
+   "word": "rating",
+   "answer": "n. 评分，评级",
+   "distractors": [
+    "n. 比率，比例",
+    "n. 定量，配给",
+    "n. 轴承，方位",
+    "n. 租金，租费",
+    "n. 格栅，栅栏"
+   ]
+  },
+  {
+   "kind": "word",
+   "word": "degrade",
+   "answer": "v. 变差，恶化，退化",
+   "distractors": [
+    "v. 改善，好转",
+    "v. 修复，恢复",
+    "v. 提升，提高",
+    "v. 分级，排序",
+    "v. 测量，评估"
+   ]
+  }
+ ]
+}

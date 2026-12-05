@@ -1,0 +1,16 @@
+{
+ "items": [
+  {
+   "kind": "word",
+   "word": "oasis",
+   "answer": "n. 绿洲",
+   "distractors": [
+    "n. 沙漠",
+    "n. 海市蜃楼",
+    "n. 泉水",
+    "n. 沙丘",
+    "n. 花园"
+   ]
+  }
+ ]
+}

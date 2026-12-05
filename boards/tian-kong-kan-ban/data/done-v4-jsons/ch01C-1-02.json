@@ -1,0 +1,28 @@
+{
+ "items": [
+  {
+   "kind": "chunk",
+   "text": "a continuous stretch of land",
+   "meaning": "连绵不断的一片陆地",
+   "distractors": [
+    "毗邻的，接壤的",
+    "反复的，频繁的",
+    "医用担架",
+    "有争议的",
+    "认真的，尽责的"
+   ]
+  },
+  {
+   "kind": "word",
+   "word": "continent",
+   "answer": "n. 大陆；洲",
+   "distractors": [
+    "n. 内容",
+    "n. 比赛",
+    "n. 容器",
+    "n. 上下文",
+    "n. 分遣队"
+   ]
+  }
+ ]
+}

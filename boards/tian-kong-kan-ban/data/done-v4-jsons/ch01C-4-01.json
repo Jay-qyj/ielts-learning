@@ -1,0 +1,6 @@
+{
+  "items": [
+    {"kind": "word", "word": "deteriorates", "answer": "v. 恶化，变坏", "distractors": ["v. 决定；确定", "v. 阻止；威慑", "v. 引爆；爆炸", "v. 察觉；发现", "v. 分离；拆卸"]},
+    {"kind": "word", "word": "aggravated", "answer": "v. 加重，加剧，使恶化", "distractors": ["v. 聚集；合计", "v. 夸大；夸张", "v. 灌溉", "v. 缓解；减轻", "v. 分配；委派"]}
+  ]
+}

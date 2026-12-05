@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "carbon dioxide",
+      "answer": "n. 二氧化碳",
+      "distractors": [
+        "n. 氮气",
+        "n. 氢气",
+        "n. 氩气",
+        "n. 氨气",
+        "n. 甲烷"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "builds up",
+      "meaning": "积累，逐渐增加",
+      "distractors": [
+        "分解，腐烂",
+        "爆炸，炸毁",
+        "建造，搭建",
+        "冲淡，稀释",
+        "消耗，用完"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "greenhouse",
+      "answer": "n. 温室，暖房",
+      "distractors": [
+        "n. 仓库",
+        "n. 车库",
+        "n. 地窖",
+        "n. 农场",
+        "n. 种植园"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "phenomenon",
+      "answer": "n. 现象",
+      "distractors": [
+        "n. 理论",
+        "n. 假设",
+        "n. 证据",
+        "n. 规律",
+        "n. 实验"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "El Nino",
+      "answer": "n. 厄尔尼诺现象",
+      "distractors": [
+        "n. 拉尼娜",
+        "n. 温室效应",
+        "n. 气候变化",
+        "n. 季风",
+        "n. 洋流"
+      ]
+    }
+  ]
+}

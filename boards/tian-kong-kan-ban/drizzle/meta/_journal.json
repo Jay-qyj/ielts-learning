@@ -1,0 +1,83 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796259839514,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796259839514,
+      "tag": "0002_sentence_bank_and_progress",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796274879157,
+      "tag": "0003_marked_words",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1796275626540,
+      "tag": "0004_marked_words_custom_flag",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1796275626540,
+      "tag": "0005_word_lookups_cache",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1796289733724,
+      "tag": "0006_word_and_sentence_notes",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1796348045603,
+      "tag": "0007_marked_words_suspect_flag",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1796436223277,
+      "tag": "0008_card_sets_for_spark_model_recognition_cards",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1796441379019,
+      "tag": "0009_chunk_sets_for_chunk_recognition",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1796458490919,
+      "tag": "0010_add_item_order_for_unified_items",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1796461453473,
+      "tag": "0011_name_lists_and_meaning_corrections",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "smog",
+      "answer": "n. 雾霾",
+      "distractors": [
+        "adj. 自满的",
+        "v. 接吻",
+        "n. 工作服",
+        "n. 马克杯",
+        "v. 走私"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "fumes",
+      "answer": "n. 尾气",
+      "distractors": [
+        "n. 保险丝",
+        "n. 罚款",
+        "n. 资金",
+        "n. 公司",
+        "n. 表格"
+      ]
+    }
+  ]
+}

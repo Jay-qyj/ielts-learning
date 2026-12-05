@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "gust",
+      "answer": "n. 一阵狂风",
+      "distractors": [
+        "n. 客人",
+        "n. 灰尘",
+        "n. 铁锈",
+        "n. 涌出，喷出",
+        "n. 热情，兴致"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "breeze",
+      "answer": "n. 微风，和风",
+      "distractors": [
+        "n. 冰冻，冻结",
+        "n. 马裤",
+        "n. 臀部；后膛",
+        "n. 布里奶酪",
+        "n. 大风，暴风"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "leave your hair still",
+      "meaning": "让头发保持静止",
+      "distractors": [
+        "放松下来，不拘束",
+        "吹毛求疵，在细枝末节上争论",
+        "令人毛骨悚然",
+        "别发火，冷静点",
+        "不断打扰某人"
+      ]
+    }
+  ]
+}

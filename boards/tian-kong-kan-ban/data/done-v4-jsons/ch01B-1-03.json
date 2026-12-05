@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "Marble",
+      "answer": "n. 大理石",
+      "distractors": [
+        "n. 碎石",
+        "n. 奇迹",
+        "n. 花岗岩",
+        "n. 石灰岩",
+        "n. 砂岩"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "free of cracks",
+      "meaning": "没有裂缝",
+      "distractors": [
+        "含杂质的",
+        "无污点的",
+        "易碎的",
+        "坚固的",
+        "昂贵的"
+      ]
+    }
+  ]
+}

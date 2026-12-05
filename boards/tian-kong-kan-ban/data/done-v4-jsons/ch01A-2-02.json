@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "longitude",
+      "answer": "n. 经度",
+      "distractors": [
+        "n. 纬度",
+        "n. 高度，海拔",
+        "n. 数量级，规模",
+        "n. 长寿，寿命",
+        "n. 陈词滥调"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "latitude",
+      "answer": "n. 纬度",
+      "distractors": [
+        "n. 经度",
+        "n. 态度",
+        "n. 感激，感谢",
+        "n. 独处，孤独",
+        "n. 高度，海拔"
+      ]
+    }
+  ]
+}

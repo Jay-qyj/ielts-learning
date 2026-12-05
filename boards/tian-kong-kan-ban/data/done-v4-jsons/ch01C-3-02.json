@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "equator",
+      "answer": "n. 赤道",
+      "distractors": [
+        "n. 方程",
+        "n. 平等",
+        "n. 平衡",
+        "n. 经线",
+        "n. 回归线"
+      ]
+    }
+  ]
+}

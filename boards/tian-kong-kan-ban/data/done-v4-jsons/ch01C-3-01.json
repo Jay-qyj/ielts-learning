@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "globe",
+      "answer": "n. 球体",
+      "distractors": [
+        "n. 圆形",
+        "n. 立方体",
+        "n. 平面",
+        "n. 地图",
+        "n. 行星"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "hemisphere",
+      "answer": "n. 半球",
+      "distractors": [
+        "n. 圆形",
+        "n. 椭圆",
+        "n. 立方体",
+        "n. 赤道",
+        "n. 直径"
+      ]
+    }
+  ]
+}

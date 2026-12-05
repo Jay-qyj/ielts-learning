@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "battle",
+      "answer": "n. 战斗，较量",
+      "distractors": [
+        "n. 瓶子",
+        "n. 牛群",
+        "n. 电池",
+        "n. 拨浪鼓",
+        "n. 面糊"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "lasts",
+      "answer": "v. 持续，延续",
+      "distractors": [
+        "n. 清单",
+        "adj. 迟到的",
+        "n. 爆炸",
+        "v. 投掷",
+        "adj. 丢失的"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "campaign",
+      "answer": "n. 战役，军事行动",
+      "distractors": [
+        "n. 香槟酒",
+        "n. 校园",
+        "n. 营地",
+        "n. 公司",
+        "n. 优胜者"
+      ]
+    }
+  ]
+}

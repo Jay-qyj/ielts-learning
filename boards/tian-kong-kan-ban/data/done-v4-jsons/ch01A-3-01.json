@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "mishap",
+      "answer": "n. 小灾难",
+      "distractors": [
+        "n. 重大灾祸",
+        "n. 好运",
+        "n. 误解",
+        "n. 错误",
+        "n. 恶作剧"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "calamity",
+      "answer": "n. 灾难，不幸的事",
+      "distractors": [
+        "n. 小事故",
+        "n. 平静",
+        "n. 气候",
+        "n. 日历",
+        "n. 计算"
+      ]
+    }
+  ]
+}

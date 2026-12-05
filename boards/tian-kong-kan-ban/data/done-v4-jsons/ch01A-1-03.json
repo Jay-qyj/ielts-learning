@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "oxygen",
+      "answer": "n. 氧；氧气",
+      "distractors": [
+        "n. 氢气",
+        "n. 氮气",
+        "n. 空气",
+        "n. 水",
+        "n. 甲烷"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "together with",
+      "meaning": "连同；和……一起",
+      "distractors": [
+        "而不是",
+        "由于",
+        "在……之间",
+        "尽管",
+        "在……之后"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "hydrogen",
+      "answer": "n. 氢气",
+      "distractors": [
+        "n. 氧气",
+        "n. 氮气",
+        "n. 空气",
+        "n. 水",
+        "n. 甲烷"
+      ]
+    }
+  ]
+}

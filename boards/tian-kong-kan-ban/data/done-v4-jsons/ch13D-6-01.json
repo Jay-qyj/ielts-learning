@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "fix",
+      "answer": "v. 修理",
+      "distractors": [
+        "v. 发现",
+        "v. 混合",
+        "v. 破坏",
+        "v. 弯曲",
+        "v. 附加"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "mend",
+      "answer": "v. 修补",
+      "distractors": [
+        "v. 介意",
+        "v. 借出",
+        "v. 发送",
+        "v. 照料",
+        "v. 撕裂"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "modify",
+      "answer": "v. 修改",
+      "distractors": [
+        "v. 编纂",
+        "v. 巩固",
+        "v. 放大",
+        "v. 缓和",
+        "v. 使合格"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "trim",
+      "answer": "v. 修剪",
+      "distractors": [
+        "v. 绊倒",
+        "v. 训练",
+        "v. 扩大",
+        "v. 延长",
+        "v. 添加"
+      ]
+    }
+  ]
+}

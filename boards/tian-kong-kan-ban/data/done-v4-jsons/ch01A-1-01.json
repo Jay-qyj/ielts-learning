@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "atmosphere",
+      "answer": "n. 大气层，大气",
+      "distractors": [
+        "n. 水圈",
+        "n. 岩石圈",
+        "n. 地幔",
+        "n. 地核",
+        "n. 生物群落"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "water vapour",
+      "meaning": "水蒸气，水汽",
+      "distractors": [
+        "二氧化碳",
+        "甲烷",
+        "臭氧",
+        "氮",
+        "氢"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "hydrosphere",
+      "answer": "n. 水圈",
+      "distractors": [
+        "n. 大气层",
+        "n. 岩石层",
+        "n. 地幔",
+        "n. 地核",
+        "n. 生物群落"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "rock shell",
+      "meaning": "岩石外壳",
+      "distractors": [
+        "地幔",
+        "地核",
+        "大气层",
+        "水圈",
+        "生物群落"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "lithosphere",
+      "answer": "n. 岩石圈",
+      "distractors": [
+        "n. 大气层",
+        "n. 水界",
+        "n. 地幔",
+        "n. 地核",
+        "n. 生物群落"
+      ]
+    }
+  ]
+}

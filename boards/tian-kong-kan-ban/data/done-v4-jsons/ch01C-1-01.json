@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "kind": "chunk",
+      "text": "uneven ground",
+      "meaning": "不平坦的地面",
+      "distractors": [
+        "光滑的地板",
+        "松软的沙土",
+        "陡峭的岩壁",
+        "铺砌的路面",
+        "肥沃的农田"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "terrain",
+      "answer": "n. 地形",
+      "distractors": [
+        "n. 领土",
+        "n. 气候",
+        "n. 土壤",
+        "n. 表面",
+        "n. 风景"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "landscape",
+      "answer": "n. 风景，景色",
+      "distractors": [
+        "n. 地形",
+        "n. 肖像",
+        "n. 地图",
+        "n. 建筑",
+        "n. 气候"
+      ]
+    }
+  ]
+}

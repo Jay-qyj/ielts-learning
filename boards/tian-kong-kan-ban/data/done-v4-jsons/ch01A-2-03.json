@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "horizon",
+      "answer": "n. 地平线",
+      "distractors": [
+        "n. 垂直线",
+        "n. 视线",
+        "n. 子午线",
+        "n. 等高线",
+        "n. 海平面"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "altitude",
+      "answer": "n. 高度，海拔",
+      "distractors": [
+        "n. 纬度",
+        "n. 经度",
+        "n. 态度",
+        "n. 深度",
+        "n. 长度"
+      ]
+    }
+  ]
+}

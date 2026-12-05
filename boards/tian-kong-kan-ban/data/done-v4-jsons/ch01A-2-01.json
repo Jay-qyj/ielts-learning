@@ -1,0 +1,64 @@
+{
+ "items": [
+  {
+   "kind": "word",
+   "word": "Oxygen",
+   "answer": "n. 氧",
+   "distractors": [
+    "n. 氢",
+    "n. 氮",
+    "n. 碳",
+    "n. 硫",
+    "n. 铁"
+   ]
+  },
+  {
+   "kind": "chunk",
+   "text": "combined with",
+   "meaning": "与…结合",
+   "distractors": [
+    "和…相比",
+    "和…相连",
+    "和…竞争",
+    "和…联系",
+    "和…混淆"
+   ]
+  },
+  {
+   "kind": "word",
+   "word": "oxide",
+   "answer": "n. 氧化物",
+   "distractors": [
+    "n. 酸",
+    "n. 碱",
+    "n. 盐",
+    "n. 溶液",
+    "n. 沉淀"
+   ]
+  },
+  {
+   "kind": "chunk",
+   "text": "breathe out",
+   "meaning": "呼出",
+   "distractors": [
+    "屏住呼吸",
+    "喘气",
+    "窒息",
+    "深呼吸",
+    "打嗝"
+   ]
+  },
+  {
+   "kind": "word",
+   "word": "carbon dioxide",
+   "answer": "n. 二氧化碳",
+   "distractors": [
+    "n. 氮气",
+    "n. 氢气",
+    "n. 甲烷",
+    "n. 氨气",
+    "n. 水蒸气"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "glacier",
+      "answer": "n. 冰川",
+      "distractors": [
+        "n. 玻璃工",
+        "n. 釉料",
+        "adj. 糖渍的",
+        "n. 斜坡",
+        "n. 砾石"
+      ]
+    }
+  ]
+}

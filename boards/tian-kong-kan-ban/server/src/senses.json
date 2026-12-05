@@ -1,0 +1,702 @@
+{
+ "ch01C-2-04": {
+  "flat": {
+   "pos": "adj.",
+   "mean": "平坦的；扁平的；单调的"
+  }
+ },
+ "ch01D-1-03": {
+  "mean": {
+   "pos": "v.",
+   "mean": "意思是；意味着"
+  }
+ },
+ "ch01D-3-03": {
+  "range": {
+   "pos": "n.",
+   "mean": "山脉；范围"
+  }
+ },
+ "ch01E-7-02": {
+  "chain": {
+   "pos": "n.",
+   "mean": "连锁店；一连串（人或事物）"
+  }
+ },
+ "ch01F-4-02": {
+  "field": {
+   "pos": "n.",
+   "mean": "原野；场地；野外"
+  }
+ },
+ "ch01G-6-01": {
+  "root": {
+   "pos": "n.",
+   "mean": "词根，字根；根源"
+  }
+ },
+ "ch02A-1-01": {
+  "root": {
+   "pos": "n.",
+   "mean": "根 v. （使）生根"
+  }
+ },
+ "ch02B-3-03": {
+  "field": {
+   "pos": "n.",
+   "mean": "原野；场地；野外"
+  }
+ },
+ "ch02C-3-02": {
+  "root": {
+   "pos": "n.",
+   "mean": "根 v. （使）生根"
+  }
+ },
+ "ch02C-4-01": {
+  "bear": {
+   "pos": "v.",
+   "mean": "生（孩子）；容忍；承担（责任）"
+  },
+  "fruit": {
+   "pos": "n.",
+   "mean": "水果；成果"
+  }
+ },
+ "ch02C-4-05": {
+  "fruit": {
+   "pos": "n.",
+   "mean": "水果；成果"
+  }
+ },
+ "ch02E-4-05": {
+  "root": {
+   "pos": "n.",
+   "mean": "根 v. （使）生根"
+  }
+ },
+ "ch02F-4-05": {
+  "chain": {
+   "pos": "n.",
+   "mean": "链子，链条"
+  }
+ },
+ "ch03A-3-04": {
+  "chain": {
+   "pos": "n.",
+   "mean": "链子，链条"
+  }
+ },
+ "ch03C-4-02": {
+  "spring": {
+   "pos": "n.",
+   "mean": "春天；泉水 v. 跳跃；涌出"
+  }
+ },
+ "ch03E-3-01": {
+  "bear": {
+   "pos": "n.",
+   "mean": "熊"
+  }
+ },
+ "ch03E-4-04": {
+  "trunk": {
+   "pos": "n.",
+   "mean": "象鼻"
+  }
+ },
+ "ch03F-4-07": {
+  "field": {
+   "pos": "n.",
+   "mean": "原野；场地；野外"
+  }
+ },
+ "ch03G-3-04": {
+  "field": {
+   "pos": "n.",
+   "mean": "原野；场地；野外"
+  }
+ },
+ "ch03H-4-01": {
+  "bear": {
+   "pos": "n.",
+   "mean": "熊"
+  }
+ },
+ "ch03H-4-02": {
+  "mate": {
+   "pos": "n.",
+   "mean": "配偶"
+  }
+ },
+ "ch04B-9-02": {
+  "flat": {
+   "pos": "adj.",
+   "mean": "平坦的；扁平的；单调的"
+  }
+ },
+ "ch05A-4-02": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch05G-3-01": {
+  "flat": {
+   "pos": "adj.",
+   "mean": "平坦的；扁平的；单调的"
+  }
+ },
+ "ch05H-1-03": {
+  "trunk": {
+   "pos": "n.",
+   "mean": "树干；躯干；大箱子"
+  }
+ },
+ "ch06C-3-06": {
+  "wrap": {
+   "pos": "v.",
+   "mean": "裹，包；用缠绕"
+  }
+ },
+ "ch07A-2-01": {
+  "spring": {
+   "pos": "n.",
+   "mean": "春天；泉水 v. 跳跃；涌出"
+  }
+ },
+ "ch07A-7-04": {
+  "core": {
+   "pos": "n.",
+   "mean": "中心，核心；地核"
+  }
+ },
+ "ch07B-5-04": {
+  "bow": {
+   "pos": "v./n.",
+   "mean": "鞠躬；弯腰"
+  }
+ },
+ "ch08A-1-04": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch08A-4-02": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch08B-7-02": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch09C-1-02": {
+  "bar": {
+   "pos": "n.",
+   "mean": "酒吧；吧台"
+  }
+ },
+ "ch09C-1-03": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch09C-3-02": {
+  "flat": {
+   "pos": "adj.",
+   "mean": "平坦的；扁平的；单调的"
+  }
+ },
+ "ch09C-7-02": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch09C-9-01": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch09D-6-04": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch09E-6-01": {
+  "pitch": {
+   "pos": "v.",
+   "mean": "投，掷；（棒球中的）投球 n. 球场；（ Rugby 中的）传球"
+  }
+ },
+ "ch11B-3-01": {
+  "apply": {
+   "pos": "v.",
+   "mean": "应用；适用"
+  }
+ },
+ "ch11B-5-02": {
+  "wrap": {
+   "pos": "v.",
+   "mean": "包，裹 n. 披肩"
+  }
+ },
+ "ch11C-2-02": {
+  "flat": {
+   "pos": "adj.",
+   "mean": "平坦的；扁平的；单调的"
+  }
+ },
+ "ch13A-5-02": {
+  "bear": {
+   "pos": "n.",
+   "mean": "熊"
+  },
+  "field": {
+   "pos": "n.",
+   "mean": "原野；场地；野外"
+  }
+ },
+ "ch13D-3-01": {
+  "bar": {
+   "pos": "n.",
+   "mean": "栅，栏杆；条，长块"
+  }
+ },
+ "ch14C-1-01": {
+  "field": {
+   "pos": "n.",
+   "mean": "原野；场地；野外"
+  }
+ },
+ "ch14E-1-02": {
+  "wrap": {
+   "pos": "v.",
+   "mean": "包，裹 n. 披肩"
+  }
+ },
+ "ch15B-4-01": {
+  "order": {
+   "pos": "n.",
+   "mean": "次序；整齐 v. 命令"
+  }
+ },
+ "ch16B-5-02": {
+  "flat": {
+   "pos": "n.",
+   "mean": "公寓；平坦的"
+  }
+ },
+ "ch16C-1-02": {
+  "order": {
+   "pos": "v.",
+   "mean": "点（菜）；命令 n. 顺序"
+  }
+ },
+ "ch16D-2-01": {
+  "fruit": {
+   "pos": "n.",
+   "mean": "水果；成果"
+  }
+ },
+ "ch16E-5-02": {
+  "order": {
+   "pos": "v.",
+   "mean": "点（菜）；命令 n. 顺序"
+  }
+ },
+ "ch18B-5-03": {
+  "range": {
+   "pos": "n.",
+   "mean": "范围；一系列 v. （在一定范围内）变动"
+  }
+ },
+ "ch18C-3-03": {
+  "order": {
+   "pos": "n.",
+   "mean": "次序；整齐 v. 命令"
+  }
+ },
+ "ch18E-5-02": {
+  "order": {
+   "pos": "n.",
+   "mean": "次序；整齐 v. 命令"
+  }
+ },
+ "ch18G-7-03": {
+  "order": {
+   "pos": "n.",
+   "mean": "次序；整齐 v. 命令"
+  }
+ },
+ "ch19A-1-01": {
+  "field": {
+   "pos": "n.",
+   "mean": "领域"
+  }
+ },
+ "ch19A-3-03": {
+  "spring": {
+   "pos": "n.",
+   "mean": "春天；泉水 v. 跳跃；涌出"
+  }
+ },
+ "ch19A-8-01": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch19A-9-04": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch19A-9-05": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch20E-1-02": {
+  "flat": {
+   "pos": "adj.",
+   "mean": "平坦的；扁平的；单调的"
+  }
+ },
+ "ch20G-3-01": {
+  "permit": {
+   "pos": "n",
+   "mean": "许可证"
+  }
+ },
+ "ch21A-2-03": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch21A-7-04": {
+  "peel": {
+   "pos": "v.",
+   "mean": "剥落；掉漆；脱皮"
+  }
+ },
+ "ch21A-8-03": {
+  "swallow": {
+   "pos": "v.",
+   "mean": "咽下，吞下"
+  }
+ },
+ "ch21C-2-02": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch21C-7-03": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch21D-4-01": {
+  "spring": {
+   "pos": "n.",
+   "mean": "春天；泉水 v. 跳跃；涌出"
+  }
+ },
+ "ch21D-6-04": {
+  "swallow": {
+   "pos": "v.",
+   "mean": "咽下，吞下"
+  }
+ },
+ "ch21E-4-04": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch21E-7-04": {
+  "swallow": {
+   "pos": "v.",
+   "mean": "咽下，吞下"
+  }
+ },
+ "ch21I-4-02": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch21J-3-01": {
+  "field": {
+   "pos": "n.",
+   "mean": "领域"
+  }
+ },
+ "ch21K-5-02": {
+  "mean": {
+   "pos": "adj.",
+   "mean": "卑部的；吝音的 v. 意思是"
+  }
+ },
+ "ch22A-7-01": {
+  "wrap": {
+   "pos": "v.",
+   "mean": "包，裹 n. 披肩"
+  }
+ },
+ "ext-mx7ac3tm-368qt": {
+  "host": {
+   "pos": "v.",
+   "mean": "为……提供栖息地；容纳"
+  }
+ },
+ "ext-mx7aasei-9mnjx": {
+  "total": {
+   "pos": "v.",
+   "mean": "总计；总数达"
+  }
+ },
+ "ext-mx7a7rqh-1ua62": {
+  "bark": {
+   "pos": "n.",
+   "mean": "树皮"
+  },
+  "spread": {
+   "pos": "v.",
+   "mean": "传播；散布"
+  },
+  "dead": {
+   "pos": "adj.",
+   "mean": "致命的"
+  }
+ },
+ "ext-mx7ab358-5eftw": {
+  "bark": {
+   "pos": "n.",
+   "mean": "树皮"
+  },
+  "can": {
+   "pos": "aux.",
+   "mean": "能；可以"
+  }
+ },
+ "ext-mx7aashu-3bcd8": {
+  "bark": {
+   "pos": "n.",
+   "mean": "树皮"
+  },
+  "determine": {
+   "pos": "adj.",
+   "mean": "意志坚定的；坚定的"
+  },
+  "population": {
+   "pos": "n.",
+   "mean": "种群；数量"
+  }
+ },
+ "ext-mx7a6yin-7i5uu": {
+  "picture": {
+   "pos": "v.",
+   "mean": "想象；描绘"
+  }
+ },
+ "ext-mx7a4q65-2sk3q": {
+  "march": {
+   "pos": "v.",
+   "mean": "行进；进军"
+  },
+  "can": {
+   "pos": "aux.",
+   "mean": "能；可以"
+  },
+  "just": {
+   "pos": "adv.",
+   "mean": "就；随时"
+  }
+ },
+ "ext-mx7a9ro6-93hz3": {
+  "balance": {
+   "pos": "n.",
+   "mean": "平衡；比重"
+  },
+  "tolerance": {
+   "pos": "n.",
+   "mean": "耐受；耐受性"
+  }
+ },
+ "ext-mx7ac0xi-cyir": {
+  "bother": {
+   "pos": "v.",
+   "mean": "在乎；介意"
+  }
+ },
+ "ext-mx7acqxk-6wnk0": {
+  "can": {
+   "pos": "aux.",
+   "mean": "能；可以"
+  },
+  "just": {
+   "pos": "adv.",
+   "mean": "只；就"
+  },
+  "might": {
+   "pos": "aux.",
+   "mean": "可能"
+  }
+ },
+ "ext-mx7aaaxj-372sw": {
+  "wide": {
+   "pos": "adv.",
+   "mean": "广泛地"
+  }
+ },
+ "ext-mx7a8cd6-6qos9": {
+  "target": {
+   "pos": "v.",
+   "mean": "把……作为目标；盯上"
+  }
+ },
+ "ext-mx7aaegp-3g7tx": {
+  "impact": {
+   "pos": "n.",
+   "mean": "冲击；撞击"
+  },
+  "experience": {
+   "pos": "v.",
+   "mean": "经受；经历"
+  },
+  "levels": {
+   "pos": "n.",
+   "mean": "水平；程度"
+  },
+  "mine": {
+   "pos": "n.",
+   "mean": "采矿；采矿业"
+  },
+  "sail": {
+   "pos": "adj.",
+   "mean": "帆船的"
+  }
+ },
+ "ext-mx7af9wi-96azw": {
+  "strength": {
+   "pos": "n.",
+   "mean": "强度；坚固"
+  },
+  "mine": {
+   "pos": "n.",
+   "mean": "采矿；采矿业"
+  }
+ },
+ "ext-mx7achd7-25g6o": {
+  "suggests": {
+   "pos": "v.",
+   "mean": "认为；表示"
+  }
+ },
+ "ext-mx7ad1dd-9pqc0": {
+  "research": {
+   "pos": "n.",
+   "mean": "研究"
+  }
+ },
+ "ext-mx7adbyf-6g9zp": {
+  "details": {
+   "pos": "n.",
+   "mean": "细节；详情"
+  }
+ },
+ "ext-mx7aawht-6dcf5": {
+  "however": {
+   "pos": "adv.",
+   "mean": "然而；但是"
+  }
+ },
+ "ext-mx7ab33l-8fuc0": {
+  "mean": {
+   "pos": "v.",
+   "mean": "意味着；意思是"
+  },
+  "involve": {
+   "pos": "v.",
+   "mean": "涉及；包括"
+  },
+  "exist": {
+   "pos": "adj.",
+   "mean": "现有的；现存的"
+  },
+  "strain": {
+   "pos": "n.",
+   "mean": "品种；品系"
+  },
+  "general": {
+   "pos": "adv.",
+   "mean": "通常；一般来说"
+  }
+ },
+ "ext-mx7a9a4g-gsfx": {
+  "limit": {
+   "pos": "adj.",
+   "mean": "有限的"
+  }
+ },
+ "ext-mx7a9w9k-8i1h4": {
+  "ash": {
+   "pos": "n.",
+   "mean": "白蜡树"
+  }
+ },
+ "ext-mx7a6oeb-6m987": {
+  "large": {
+   "pos": "adv.",
+   "mean": "主要地；基本上"
+  }
+ },
+ "ext-mx7a6rba-5n419": {
+  "however": {
+   "pos": "adv.",
+   "mean": "然而；但是"
+  }
+ },
+ "ext-mx7a7gmh-1u2aw": {
+  "blocks": {
+   "pos": "v.",
+   "mean": "堵塞；阻塞"
+  }
+ },
+ "ext-mx7a83td-62eaw": {
+  "strain": {
+   "pos": "n.",
+   "mean": "菌株；品种"
+  }
+ },
+ "ext-mx7a8cg4-58dew": {
+  "mysterious": {
+   "pos": "adv.",
+   "mean": "神秘地"
+  }
+ },
+ "ext-mx7a8chk-7fnw5": {
+  "work out": {
+   "pos": "phr. v.",
+   "mean": "弄清；搞明白"
+  },
+  "succumb": {
+   "pos": "v.",
+   "mean": "（不敌病害）倒下；死去"
+  }
+ }
+}

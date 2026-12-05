@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "ore",
+      "answer": "n. 矿石",
+      "distractors": [
+        "n. 金属",
+        "n. 土壤",
+        "n. 沉积物",
+        "n. 晶体",
+        "n. 燃料"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "mineral",
+      "answer": "n. 矿物",
+      "distractors": [
+        "n. 岩石",
+        "n. 合金",
+        "n. 化合物",
+        "n. 元素",
+        "n. 有机质"
+      ]
+    }
+  ]
+}

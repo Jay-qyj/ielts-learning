@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "defeated",
+      "answer": "v. 击败，战胜",
+      "distractors": [
+        "v. 防守",
+        "v. 撤退",
+        "v. 承认",
+        "v. 加入",
+        "v. 躲避"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "resisted",
+      "answer": "v. 抵抗，抵制",
+      "distractors": [
+        "v. 协助",
+        "v. 坚持",
+        "v. 屈服",
+        "v. 接受",
+        "v. 放弃"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "gave way",
+      "meaning": "让步，屈服",
+      "distractors": [
+        "坚持立场",
+        "发起进攻",
+        "撤退",
+        "保持沉默",
+        "取得控制"
+      ]
+    }
+  ]
+}

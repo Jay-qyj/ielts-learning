@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "Magma",
+      "answer": "n. 岩浆",
+      "distractors": [
+        "n. 磁铁",
+        "n. 杂志",
+        "n. 镁",
+        "n. 磁性",
+        "n. 沉积物"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "at its hottest",
+      "meaning": "最热的时候",
+      "distractors": [
+        "处于低温状态",
+        "冷却以后",
+        "达到压力峰值",
+        "初始阶段",
+        "以高速运动"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "thermodynamic",
+      "answer": "adj. 热力的；热力学的",
+      "distractors": [
+        "adj. 动态的",
+        "adj. 静态的",
+        "adj. 几何的",
+        "adj. 化学的",
+        "adj. 外交的"
+      ]
+    }
+  ]
+}

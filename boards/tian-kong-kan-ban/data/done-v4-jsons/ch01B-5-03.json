@@ -1,0 +1,40 @@
+{
+ "items": [
+  {
+   "kind": "word",
+   "word": "tsunami",
+   "answer": "n. 海啸",
+   "distractors": [
+    "n. 潮汐",
+    "n. 洪水",
+    "n. 飓风",
+    "n. 泥石流",
+    "n. 雪崩"
+   ]
+  },
+  {
+   "kind": "word",
+   "word": "earthquake",
+   "answer": "n. 地震",
+   "distractors": [
+    "n. 火山爆发",
+    "n. 山体滑坡",
+    "n. 台风",
+    "n. 旱灾",
+    "n. 龙卷风"
+   ]
+  },
+  {
+   "kind": "chunk",
+   "text": "two sides of the same event",
+   "meaning": "同一事件的两个方面",
+   "distractors": [
+    "副作用",
+    "附带活动",
+    "双方共同的立场",
+    "表面现象",
+    "无论如何"
+   ]
+  }
+ ]
+}

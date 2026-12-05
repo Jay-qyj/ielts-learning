@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "pole",
+      "answer": "n. （地）极",
+      "distractors": [
+        "n. 民意调查",
+        "n. 水池",
+        "n. 堆，垛",
+        "n. 鼹鼠",
+        "n. 角色"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "polar",
+      "answer": "adj. 极地的，近极地的",
+      "distractors": [
+        "adj. 太阳的",
+        "adj. 流行的",
+        "adj. 有礼貌的",
+        "adj. 寒冷的",
+        "adj. 苍白的"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "arctic",
+      "answer": "n. 北极地区",
+      "distractors": [
+        "n. 大西洋",
+        "n. 太平洋",
+        "n. 印度洋",
+        "n. 欧洲",
+        "n. 亚洲"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "Antarctic",
+      "answer": "n. 南极地区",
+      "distractors": [
+        "n. 北冰洋",
+        "n. 大西洋",
+        "n. 太平洋",
+        "n. 印度洋",
+        "n. 欧洲"
+      ]
+    }
+  ]
+}

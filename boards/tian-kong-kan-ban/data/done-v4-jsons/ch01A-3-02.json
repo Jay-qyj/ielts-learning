@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "catastrophic",
+      "answer": "adj. 灾难性的",
+      "distractors": [
+        "adj. 催化的",
+        "adj. 分解代谢的",
+        "adj. 紧张性精神症的",
+        "adj. 导泻的",
+        "adj. 安全的"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "disaster",
+      "answer": "n. 灾难",
+      "distractors": [
+        "n. 疾病",
+        "n. 厌恶",
+        "n. 沙漠",
+        "n. 距离",
+        "n. 分配"
+      ]
+    }
+  ]
+}

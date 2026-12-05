@@ -1,0 +1,33 @@
+{
+  "runtime": "typescript",
+  "platformVersion": 31,
+  "entry": "client/dist/index.html",
+  "name": "填空看板",
+  "slug": "tian-kong-kan-ban",
+  "managedCronJobs": [
+    {
+      "cron_id": "tian-kong-kan-ban-daily-plan",
+      "owner": "space:tian-kong-kan-ban",
+      "action": "prepareDailyPlan",
+      "schedule_key": "daily@07:43:58_user_current",
+      "timezone": "@user.current",
+      "purpose": "Every morning, plan the day's new sentences and the due wrong-sentence reviews"
+    },
+    {
+      "cron_id": "tian-kong-kan-ban-cardgen",
+      "owner": "space:tian-kong-kan-ban",
+      "action": "tickCardGenerator",
+      "schedule_key": "interval@30m",
+      "timezone": "@user.current",
+      "purpose": "Every 30 minutes, top up the Spark recognition-card pools (review 10, new + external 5) and spawn the background card generator when work is pending"
+    },
+    {
+      "cron_id": "tian-kong-kan-ban-chunkgen",
+      "owner": "space:tian-kong-kan-ban",
+      "action": "tickChunkGenerator",
+      "schedule_key": "interval@30m",
+      "timezone": "@user.current",
+      "purpose": "Every 30 minutes, top up the Spark chunk-segmentation jobs (review 10, new + external 5) and spawn the background chunk generator when work is pending"
+    }
+  ]
+}

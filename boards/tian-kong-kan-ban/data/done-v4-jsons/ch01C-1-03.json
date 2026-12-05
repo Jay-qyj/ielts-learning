@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "kind": "word",
+      "word": "seismic",
+      "answer": "adj. 地震的，地震引起的",
+      "distractors": [
+        "adj. 火山的",
+        "adj. 洪水的",
+        "adj. 海啸的",
+        "adj. 声波的",
+        "adj. 地质的"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "in one piece",
+      "meaning": "完好无损地",
+      "distractors": [
+        "支离破碎地",
+        "逐块地",
+        "一次性地",
+        "部分地",
+        "单件地"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "avalanche",
+      "answer": "n. 雪崩",
+      "distractors": [
+        "n. 山体滑坡",
+        "n. 泥石流",
+        "n. 冰川",
+        "n. 冰雹",
+        "n. 暴风"
+      ]
+    }
+  ]
+}

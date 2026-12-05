@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "kind": "chunk",
+      "text": "Wet ground",
+      "meaning": "潮湿的地面",
+      "distractors": [
+        "西边的土地",
+        "干燥的土壤",
+        "坚实的地基",
+        "磨碎的谷物",
+        "运动场地"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "thick with grass",
+      "meaning": "长满茂密的草",
+      "distractors": [
+        "覆盖着厚厚的玻璃",
+        "覆盖着浓稠的油脂",
+        "带有优雅的风度",
+        "周围是高大的树丛",
+        "混合着粗糙的沙土"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "swamp",
+      "answer": "n. 沼泽，湿地",
+      "distractors": [
+        "n. 蜂群",
+        "n. 天鹅",
+        "n. 交换",
+        "n. 邮票",
+        "n. 斜坡"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "fan of silt",
+      "meaning": "泥沙冲积扇",
+      "distractors": [
+        "淤泥中的狂热追随者",
+        "用来通风降温的机器",
+        "丝绸制成的轻薄装饰物",
+        "盐粒覆盖的圆形平台",
+        "狭缝里积聚的沉积物"
+      ]
+    },
+    {
+      "kind": "chunk",
+      "text": "at a river mouth",
+      "meaning": "在河流入海口处",
+      "distractors": [
+        "位于源头处",
+        "处于河岸旁边",
+        "位于嘴巴里面",
+        "处于分叉地点",
+        "位于上游地区"
+      ]
+    },
+    {
+      "kind": "word",
+      "word": "delta",
+      "answer": "n. 三角洲",
+      "distractors": [
+        "n. 数据",
+        "n. 债务",
+        "n. 戏剧",
+        "n. 经销商",
+        "n. 初次登台"
+      ]
+    }
+  ]
+}
