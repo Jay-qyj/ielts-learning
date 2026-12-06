@@ -17,7 +17,9 @@ tools.
 client/                 React + TS frontend (src: App.tsx, api.ts, main.tsx)
 server/src/             Server actions (actions.ts), schema (schema.ts),
                         bundled data (sentences.json, dictionary.json, senses.json)
-drizzle/                SQL migrations 0001–0011 (the schema — Postgres-ready)
+drizzle/                SQL migrations 0001–0011 (the schema — SQLite
+                        dialect, NOT Postgres-ready; translate to Postgres
+                        first, see GPT-TASK.md at the repo root)
 data/                   Question data + generation task package
   sentences-2537.json       All 2,537 book sentences (source of truth)
   done-v4-jsons/            48 sentences with finished v4 question JSONs
@@ -48,8 +50,10 @@ Rebuild the board as a **static site + Supabase**:
    (120 new sentences/day), wrong-word book, meaning corrections, blacklist /
    whitelist, chapter progress.
 2. **Backend**: replace server actions + SQLite with **Supabase Postgres**.
-   The `drizzle/` migrations already describe the schema — run them on
-   Supabase. Use the Supabase JS client from the static frontend.
+   The `drizzle/` migrations describe the schema, but they are **SQLite
+   dialect (e.g. `AUTOINCREMENT`) — translate them to Postgres first**
+   into `drizzle-postgres/`, then run them on Supabase (see `GPT-TASK.md`
+   at the repo root). Use the Supabase JS client from the static frontend.
    Single user, no auth needed beyond the Supabase anon key; keep the key out
    of git (env / build-time config).
 3. **Data**: seed Supabase from `data/sentences-2537.json` +
