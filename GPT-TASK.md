@@ -69,6 +69,24 @@ Module: `boards/tian-kong-kan-ban/`. Full detail in its `README.md`.
      they will be exported separately. Seed the 2,537 book sentences.
 5. **Do NOT regenerate questions in this job.** Question generation is
    Job 2 below. The board only imports + displays v4 JSONs.
+6. **Overhaul — delete the old generation path.** The static rebuild is
+   also the overhaul the owner already approved: once the v4 JSONs exist,
+   the board ONLY imports + displays. Do NOT rebuild any of this in the
+   static version:
+   - server-side question generation (the Spark / model-call generation
+     path in `server/src/actions.ts`, including lazy regeneration on
+     sentence submit)
+   - the discard flow (discarding a generated card)
+   - the cardgen / backfill scheduling (the `tickCardGenerator` cron in
+     `space.json`, the old-question backfill of ≤2 per tick)
+   - the blacklist / whitelist machinery (`blacklistPairs`,
+     `whitelistItems`, `SPARK_BLACKLIST_PAIRS` in `server/src/actions.ts`
+     and the schema)
+   - any server cron at all — the static site has no server; the daily
+     plan (120 new sentences/day) is computed from the date on the client.
+   **Import OVERWRITES:** when a v4 JSON is imported for a sentence that
+   already has a card, the new card replaces the old one completely — no
+   merging with the old question.
 
 **Acceptance for Job 1:** 2,537 sentences in Supabase; the 48 done v4 JSONs
 imported; wrong-word book holds 222 words with their miss counts; the

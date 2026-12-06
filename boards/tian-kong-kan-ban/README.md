@@ -47,8 +47,11 @@ Rebuild the board as a **static site + Supabase**:
 
 1. **Frontend**: keep the React client (or rewrite it). Keep every current
    feature: merged single-question practice, review-first lock, daily plan
-   (120 new sentences/day), wrong-word book, meaning corrections, blacklist /
-   whitelist, chapter progress.
+   (120 new sentences/day), wrong-word book, meaning corrections, chapter
+   progress. The old generation machinery is DELETED in this rebuild, not
+   kept — see step 6 in `GPT-TASK.md` at the repo root (no Spark
+   generation, no discard flow, no cardgen/backfill, no blacklist /
+   whitelist).
 2. **Backend**: replace server actions + SQLite with **Supabase Postgres**.
    The `drizzle/` migrations describe the schema, but they are **SQLite
    dialect (e.g. `AUTOINCREMENT`) — translate them to Postgres first**
